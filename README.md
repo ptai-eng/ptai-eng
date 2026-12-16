@@ -46,7 +46,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ptai-eng/chronos-agent">
-        <img src="./assets/chronos.svg" width="56" height="56" alt="CHRONOS Agent" />
+        <img src="./assets/chronos-agent.svg" width="56" height="56" alt="CHRONOS Agent" />
         <br />
         <b>chronos-agent</b>
       </a>
@@ -73,7 +73,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/ptai-eng/OpenSerial-Studio">
-        <img src="./assets/openserial.svg" width="56" height="56" alt="OpenSerial Studio" />
+        <img src="./assets/openserial-studio.svg" width="56" height="56" alt="OpenSerial Studio" />
         <br />
         <b>OpenSerial-Studio</b>
       </a>
