@@ -23,12 +23,14 @@
 ![STM32](https://img.shields.io/badge/STM32-0284C7.svg?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**Software, Web & Backend**  
+**Electronics, EDA & Simulation**  
+![LTspice](https://img.shields.io/badge/LTspice-0067B9?style=for-the-badge&logo=ltspice&logoColor=white)
+![Proteus](https://img.shields.io/badge/Proteus-0D9488?style=for-the-badge&logo=proteus&logoColor=white)
+![OrCAD](https://img.shields.io/badge/OrCAD-C8102E?style=for-the-badge)
+![Tinkercad](https://img.shields.io/badge/Tinkercad-EA580C?style=for-the-badge&logo=tinkercad&logoColor=white)
+
+**Software, AI & Infrastructure**  
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-
-**AI, Data & Infrastructure**  
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%230284C7.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Playwright](https://img.shields.io/badge/-Playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white)
