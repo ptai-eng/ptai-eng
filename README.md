@@ -60,7 +60,7 @@
     </td>
   </tr>
   <tr>
-    <td>Code graph and blast-radius analysis engine written in Rust. Pairs AST indexing, KuzuDB, V8 runtime coverage, and mutation testing across 12 MCP tools.</td>
+    <td>Single-binary Rust MCP engine for gated code editing. Pairs Tree-sitter AST indexing, KuzuDB 5D code graphs, PageRank blast-radius gating, and edge-verified refactoring across 14 MCP tools.</td>
     <td>Header-only C++23 SDK for the Model Context Protocol. Handles JSON-RPC 2.0 transport over stdio and IPC without external runtime dependencies.</td>
   </tr>
   <tr>
@@ -80,8 +80,8 @@
     </td>
   </tr>
   <tr>
-    <td>Local document extraction and RAG workspace. Converts PDFs, audio, images, and web pages into Markdown backed by local ChromaDB vector storage.</td>
-    <td>Web Serial & MCP hardware telemetry workstation. Features Radix-2 FFT spectral metrology, IEEE-1057 sine fitting, real-time binary framebuffer visualization, and 4-platform firmware codegen.</td>
+    <td>Local multimodal data refinery, repo context firewall, and hybrid RAG workspace. Pairs offline Vietnamese OCR, prompt-injection filtering, Multilingual E5 ONNX + SQLite FTS5 retrieval, and a 9-tool MCP server.</td>
+    <td>Browser serial workbench, DSP/RF lab, and MCU flasher over Web Serial &amp; BLE. Features IEEE-1241 FFT analysis, 2.4 GHz RF scanning, virtual shields, ESP/MicroPython/AVR flashing, and a 6-tool MCP bridge.</td>
   </tr>
 </table>
 
